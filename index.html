@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>heyFajek</title>
+    <link rel="icon" type="image/x-icon" href="icon-transparent-black.svg">
+    <style>
+        /* @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap'); */
+        body {
+            background-color: whitesmoke;
+            /* font-family: 'Inter', sans-serif; */
+            margin: 0;
+            min-height: 100vh;
+            min-height: 100dvh;
+            display: flex;
+            flex-direction: column;
+        }
+        .profilePicture {
+            width: 100px;
+            display: block;
+            margin: 20px auto -20px auto;
+            border-radius: 50px;
+        }
+        header {
+            text-align: center;
+            font-optical-sizing: auto;
+        }
+        header h1 {
+            font-style: normal;
+            font-weight: 800;
+            font-size: 38px;
+            margin-bottom: -5px;
+        }
+        header h3 {
+            font-style: italic;
+            font-weight: 400;
+            font-size: 16px;
+        }
+        header a:visited {
+            color: blue;
+        }
+        hr {
+            width: 50%;
+            max-width: 200px;
+            height: 1px;
+            background-color: black;
+            border: none;
+            margin: 20px auto 0;
+        }
+        .main table {
+            width: 90%;
+            max-width: 500px;
+            font-size: 16px;
+            margin:  50px auto 0;
+            border: 2px solid black;
+            border-collapse: separate;
+            border-spacing: 0;
+            border-radius: 2px;
+            overflow: hidden;
+        }
+        .main th,
+        .main td {
+            padding: 6px;
+            border-right: 2px solid black;
+            border-bottom: 2px solid black;
+        }
+        .main tr:last-child td, .main tr:last-child th  {
+            border-bottom: none;
+        }
+        .main th:last-child,
+        .main td:last-child {
+            border-right: none;
+        }
+        .main td {
+            text-align: center;
+        }
+        .main th[colspan="3"] {
+            font-size: 18px;
+        }
+        .main a:visited {
+            color: blue;
+        }
+        .quote {
+            text-align: center;
+            font-style: italic;
+        }
+        footer {
+            font-family: 'Times New Roman', serif;
+            margin-top: auto;
+            width: 100%;
+            text-align: center;
+        }
+        p.copyright {
+            margin: 0;
+            padding: 15px 0;
+            font-size: 12px;
+            text-align: center;
+        }
+        </style>
+</head>
+
+<body>
+    <!-- <img src="raven.ico" class="logo"> -->
+    <img src="profile.jpg" alt="profilePicture" class="profilePicture">
+    <header>
+        <h1>heyFajek</h1>
+        <h3>a nerd tech enthusiast.<br/>
+        </h3>
+        <a href="mailto:heyfajek@gmail.com" target="_blank">Email</a>
+        <a href="https://github.com/heyfajek" target="_blank">GitHub</a>
+        <a href="https://www.youtube.com/@heyfajek" target="_blank">Youtube</a>
+        <a href="https://www.instagram.com/heyfajek" target="_blank">Instagram</a>
+    </header>
+    <hr>
+    <div class="main">
+        <table>
+            <tr>
+                <th colspan="3">Web</th>
+            </tr>
+            <tr>
+                <td>HTML</td>
+                <td>9/10</td>
+                <td>Master</td>
+            </tr>
+            <tr>
+                <td>CSS</td>
+                <td>8/10</td>
+                <td>Expert</td>
+            </tr>
+            <tr>
+                <td>JavaScript</td>
+                <td>7/10</td>
+                <td>Advanced</td>
+            </tr>
+            <tr>
+                <td>PHP</td>
+                <td>5/10</td>
+                <td>Intermediate</td>
+            </tr>
+            <tr>
+                <th colspan="3">Programming</th>
+            </tr>
+            <tr>
+                <td>Python</td>
+                <td>6/10</td>
+                <td>Proficient</td>
+            </tr>
+            <tr>
+                <td>Java</td>
+                <td>3/10</td>
+                <td>Novice</td>
+            </tr>
+            <tr>
+                <th colspan="3">Systems & Network</th>
+            </tr>
+            <tr>
+                <td>Linux</td>
+                <td>7/10</td>
+                <td>Advanced</td>
+            </tr>
+            <tr>
+                <td>Networking</td>
+                <td>8/10</td>
+                <td>Expert</td>
+            </tr>
+            <tr>
+                <td>MikroTik</td>
+                <td>7/10</td>
+                <td>Advanced</td>
+            </tr>
+            <tr>
+                <td>Cisco</td>
+                <td>6/10</td>
+                <td>Proficient</td>
+            </tr>
+            <tr>
+                <th colspan="3">Hardware</th>
+            </tr>
+            <tr>
+                <td>Arduino</td>
+                <td>4/10</td>
+                <td>Apprentice</td>
+            </tr>
+            <tr>
+                <th colspan="3">Creative</th>
+            </tr>
+            <tr>
+                <td>Video Editing</td>
+                <td>7/10</td>
+                <td>Advanced</td>
+            </tr>
+            <tr>
+                <td>Photo Editing</td>
+                <td>7/10</td>
+                <td>Advanced</td>
+            </tr>
+        </table>
+    </div>
+    <p class="quote">Shinjitsu wa itsu mo hitotsu! <br/> There is always only one truth! <br/> Kenyataan hanya ada satu!</p>
+    <footer>
+        <p class="copyright">All rights reserved &#xA9; 2026 heyFajek.</p>
+    </footer>
+</body>
+</html>
